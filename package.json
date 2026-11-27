@@ -1,0 +1,24 @@
+{
+  "name": "citetrace",
+  "private": true,
+  "version": "0.1.0-m0",
+  "type": "module",
+  "description": "CiteTrace M0 - topic -> evidence cards -> anchored bullets/PEEL -> MLA 9 works cited",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@citation-js/core": "^0.7.18",
+    "@citation-js/date": "^0.5.1",
+    "@citation-js/plugin-csl": "^0.7.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

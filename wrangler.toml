@@ -1,0 +1,18 @@
+name = "citetrace-proxy"
+main = "worker/index.js"
+compatibility_date = "2025-11-01"
+
+# 这两个 ID 不要写死：去方舟控制台「在线推理」复制模型 ID / endpoint ID 后填上
+[vars]
+ARK_SEARCH_MODEL = "REPLACE_WITH_ARK_SMALL_MODEL_ID"
+ARK_GEN_MODEL = "REPLACE_WITH_ARK_BIG_MODEL_ID"
+DAILY_BUDGET = "30"
+FREE_LIMIT = "3"
+# Ark 的 web_search 工具声明如果和控制台文档不一致，直接整段覆盖：
+# ARK_TOOLS_JSON = '[{"type":"web_search"}]'
+
+[[kv_namespaces]]
+binding = "CACHES"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# 本地调试想绕过限流：wrangler dev --var DEV_BYPASS:true
